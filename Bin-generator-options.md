@@ -1,4 +1,4 @@
-# Basic sizes
+# Basic size
 
 Changing these parameters might affect compatibility with models created by Gridfinity community, so it ins't recommended. However it might be useful if you want to get something what meets your specific needs, for example if you want to create bins which are half standard grid wide to fill the gap in your drawer.
 
