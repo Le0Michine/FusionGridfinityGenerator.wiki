@@ -1,15 +1,21 @@
 # Basic size
 Changing these parameters might affect compatibility with models created by Gridfinity community, so it ins't recommended. However it might be useful if you want to get something what meets your specific needs, for example if you want to create bins which are half standard grid wide to fill the gap in your drawer.
 
-## Base width unit (mm)
+## Base width unit, X (mm)
 Default: 42mm
 
-This is the size of a base width unit. It defines the width and length of a single base section and measured along X and Y axes.
+This is the size of a base width unit. It defines the width and length of a single base section and measured along X axis.
 
-## Bin xy tolerance (mm)
+
+## Base length unit, Y (mm)
+Default: 42mm
+
+This is the size of a base length unit. It defines the width and length of a single base section and measured along Y axis.
+
+## Bin xy clearance (mm)
 Default: 0.25mm
 
-Horizontal clearance between bin base and baseplate surfaces. **Important:** this parameter should match xy tolerance for the bins
+Horizontal clearance between bin base and baseplate surfaces. **Important:** this parameter should match xy clearance for the bins
 
 
 # Main dimensions
@@ -91,8 +97,22 @@ Only relevant for Skeletonized type. Adds holes on the sides of the baseplate wh
 
 Customize connection hole diameter to fit your fastener type.
 
+# Inputs
+
+## Save as new defaults
+
+Saves input values as new default values which will persist even after fusion is closed. Between model creations inputs are preserved and do not reset to the default values automatically, for that to happen you need to click `Reset to defaults`
+
+## Reset to defaults
+
+Resets state of all inputs to the previously saved default values.
+
+## Wipe saved settings
+
+Deletes saved default values and resets all input values to the state of clean installation.
+
 # Preview
 
 ## Show preview (slow)
 
-Enables live preview of the baseplate. Might work slower for large grids.
+Enables live preview of the baseplate. Might work slower for large grids as this function effectively would generate the whole model based on the provided inputs.
