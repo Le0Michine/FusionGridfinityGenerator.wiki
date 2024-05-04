@@ -158,11 +158,22 @@ When checked will generate 4 screw holes in each base section allowing to secure
 
 Diameter of screw holes. Can be used to make bin compatible with different screw sizes.
 
-## Add magnet cutouts
+## Add magnet sockets
 
-When checked will generate sockets for magnets which can be glued in after printing. If selected in combination with "Add screw holes" it will also generate special grooves to allow printing without supports as shown on the picture below.
+When checked will generate sockets for magnets which can be glued in after printing. If selected in combination with "Add screw holes" it will also generate special grooves to allow printing using bridging without supports as shown on the picture below.
 
-![](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/d58c34aac36d636c813d5c0733e511dc8d12808f/documentation/assets/bin-magnet-cutouts-and-screw-holes-with-groove.png)
+|Bottom view|Highlighted different layers|Sliced view|
+|---|---|---|
+|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/6188a58e-e802-4c7c-ad05-55cf9db2d34c)|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/f9fba22b-8a20-443d-9358-efde36b4b92b)|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/601bcd69-c511-412d-abb1-d7e955a22ab9)|
+
+
+## Add tabs to magnet sockets
+
+When checked will generate extra cutouts around magnet sockets allowing easier extraction of the magnets if needed. This is especially useful when installing magnets with press fit, however, might make extraction of glued magnets easier as well
+
+|With screws|No screws|
+|---|---|
+|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/5c1f3b5b-ebca-44e2-a2c3-dc189f6f78a1)|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/e19c9c1f-1300-4ba9-a29a-e16acccfba80)|
 
 ## Magnet cutout diameter
 
