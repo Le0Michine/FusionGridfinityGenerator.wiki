@@ -80,6 +80,27 @@ Adjust hole diameter to better fit your screw size.
 
 Adjust countersink size at the bottom for custom screws.
 
+## Side padding
+### Add side padding
+
+When checked will generate padding bodies around baseplate sides. This allows to fill gaps between baseplate and drawer edges to prevent it from sliding around.
+
+### Padding left
+
+0 - disabled. When greater than 0 will generate padding on the left side of the baseplate (-X direction)
+
+### Padding top
+
+0 - disabled. When greater than 0 will generate padding on the top side of the baseplate (+Y direction)
+
+### Padding right
+
+0 - disabled. When greater than 0 will generate padding on the right side of the baseplate (+X direction)
+
+### Padding bottom
+
+0 - disabled. When greater than 0 will generate padding on the bottom side of the baseplate (-Y direction)
+
 ## Advanced plate size options
 ### Extra bottom thickness
 
