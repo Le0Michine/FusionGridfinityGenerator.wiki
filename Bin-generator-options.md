@@ -1,6 +1,6 @@
 The bin dialog, under Create > Gridfinity bin in the Solid workspace, groups its options in sections, described here in the order the dialog shows them. Defaults are the dialog's original ones, **Save as defaults** in the Changes section replaces them with your own.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/fusion-dialog-bin-generator.png" alt="The bin dialog with its original defaults" width="500">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/ui/fusion-dialog-bin-generator.png" alt="The bin dialog with its original defaults" width="500">
 
 # Info
 
@@ -32,7 +32,7 @@ Horizontal clearance between neighbouring bins and between the bin base and the 
 
 The baseplate sockets follow the grid exactly, the bin stands the clearance in from the grid line on every side, its feet as well as its walls. So two bins side by side have twice the clearance between them, and each foot has the clearance all around it in its socket.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/diagrams/bin-xy-clearance-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/diagrams/bin-xy-clearance-light.svg" alt="Cross section where two bins meet over a baseplate ridge: each bin stands the clearance in from the grid line, twice the clearance between the bins, and the clearance between each foot and its socket" width="600"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/diagrams/bin-xy-clearance-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/diagrams/bin-xy-clearance-light.svg" alt="Cross section where two bins meet over a baseplate ridge: each bin stands the clearance in from the grid line, twice the clearance between the bins, and the clearance between each foot and its socket" width="600"></picture>
 
 # Main dimensions
 
@@ -63,7 +63,7 @@ Puts the bin on half size feet, for a half grid baseplate, the bin keeps its siz
 
 Whole feet | Half grid | Size ending in a half
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-half-grid-off.png" alt="Bin on whole feet"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-half-grid-on.png" alt="Bin on half size feet"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-half-grid-half-row.png" alt="Bin with a row of half feet">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-half-grid-off.png" alt="Bin on whole feet"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-half-grid-on.png" alt="Bin on half size feet"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-half-grid-half-row.png" alt="Bin with a row of half feet">
 
 ## Bin height, Z (u)
 Default: 5.00
@@ -87,7 +87,7 @@ Default: off
 
 Shows a drawing of the bin cells, click or drag across cells to leave them out of the bin or put them back, so the bin fills an L or another tetris like spot. **Fill all** puts every cell back, unticking the option does the same.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-custom-shape-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-custom-shape-light.gif" alt="Drawing a bin shape, with the bin on every cell, then cells left out"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-custom-shape-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-custom-shape-light.gif" alt="Drawing a bin shape, with the bin on every cell, then cells left out"></picture>
 
 ## Actual dimensions (mm)
 
@@ -95,7 +95,7 @@ The width, length and height of the bin in mm, as calculated above.
 
 # Bin features
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-features-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-features-light.gif" alt="Changing the size, type and wall thickness of a bin, with the bin at each change"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-features-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-features-light.gif" alt="Changing the size, type and wall thickness of a bin, with the bin at each change"></picture>
 
 ## Generate body
 Default: on
@@ -107,7 +107,7 @@ Default: Hollow
 
 Hollow | Shelled | Solid
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/hollow-bin.png" alt="Hollow bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/shelled-bin.png" alt="Shelled bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/solid-bin.png" alt="Solid bin">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/hollow-bin.png" alt="Hollow bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/shelled-bin.png" alt="Shelled bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/solid-bin.png" alt="Solid bin">
 
 ### Hollow
 
@@ -121,7 +121,7 @@ Like hollow, but shelled to an even wall thickness on the sides and the bottom, 
 
 A filled bin, intended as a start for further editing, for example subtracting another body from it to make a holder for a specific item.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/specialized-bin-nozzle-creation.gif" alt="Creating a holder for nozzles from a solid bin">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/specialized-bin-nozzle-creation.gif" alt="Creating a holder for nozzles from a solid bin">
 
 ## Bin wall thickness
 Default: 1.20 mm
@@ -138,7 +138,7 @@ Default: off
 
 Adds little notches along the edge of the lip preventing stacked bins from sliding. Note that the notches are relatively small and are less effective on larger bins.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-notches.png" alt="Bin with lip notches, highlighted, where the feet of a bin stacked on top meet" width="400">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-lip-notches.png" alt="Bin with lip notches, highlighted, where the feet of a bin stacked on top meet" width="400">
 
 ## Lip type
 Default: Light
@@ -153,7 +153,7 @@ Cuts the top of the lip flat at 3.8mm, about 0.6mm lower, instead of the sharp e
 
 Light | Full | Full, not trimmed
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-light.png" alt="Light lip, cut through"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-full.png" alt="Full lip, cut through"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-full-untrimmed.png" alt="Full lip with a sharp top, cut through">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-lip-light.png" alt="Light lip, cut through"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-lip-full.png" alt="Full lip, cut through"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-lip-full-untrimmed.png" alt="Full lip with a sharp top, cut through">
 
 ## Fold long walls for stiffness
 Default: on
@@ -162,7 +162,7 @@ Folds the walls of hollow and shelled bins in along shallow creases, origami sty
 
 Off | On | Shorter panels
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-creases-off.png" alt="Bin with flat walls"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-creases-on.png" alt="Bin with creased walls"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-creases-panels.png" alt="Bin with walls creased in shorter panels">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-creases-off.png" alt="Bin with flat walls"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-creases-on.png" alt="Bin with creased walls"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-creases-panels.png" alt="Bin with walls creased in shorter panels">
 
 ### Crease depth
 Default: 2.00 mm
@@ -203,12 +203,12 @@ Shows a drawing of the compartment grid. Drag across cells to merge them into a 
 
 **Split** turns it back into single cells. Unticking the option resets the compartments to the uniform grid.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-compartments-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-compartments-light.gif" alt="Merging compartments and naming one, with the bin as compartments are merged and labeled"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-compartments-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-compartments-light.gif" alt="Merging compartments and naming one, with the bin as compartments are merged and labeled"></picture>
 
 Uniform compartments | Custom compartments A | Custom compartments B
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/bin-uniform-compartments-options.png" alt="Uniform compartments options"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/bin-custom-compartments-variant-a-options.png" alt="Custom compartments A options"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/bin-custom-compartments-variant-b-options.png" alt="Custom compartments B options">
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-uniform-compartments.png" alt="Bin with uniform compartments"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-custom-compartments-variant-a.png" alt="Bin with custom compartments A"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-custom-compartments-variant-b.png" alt="Bin with custom compartments B">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/ui/bin-uniform-compartments-options.png" alt="Uniform compartments options"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/ui/bin-custom-compartments-variant-a-options.png" alt="Custom compartments A options"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/ui/bin-custom-compartments-variant-b-options.png" alt="Custom compartments B options">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-uniform-compartments.png" alt="Bin with uniform compartments"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-custom-compartments-variant-a.png" alt="Bin with custom compartments A"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-custom-compartments-variant-b.png" alt="Bin with custom compartments B">
 
 ## Scoop
 
@@ -224,11 +224,11 @@ The largest radius of the scoop, it is smaller in bins too low for it.
 
 No scoop | Scoop
 :-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-scoop-off.png" alt="Bin without a scoop"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-scoop-on.png" alt="Bin with a scoop">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-scoop-off.png" alt="Bin without a scoop"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-scoop-on.png" alt="Bin with a scoop">
 
 ## Label tab
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-tab-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-tab-options-light.gif" alt="Changing the label tab length and position in the dialog, with the bin for each"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-label-tab-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-label-tab-options-light.gif" alt="Changing the label tab length and position in the dialog, with the bin for each"></picture>
 
 ### Add label tab (along bin width)
 Default: off
@@ -262,14 +262,14 @@ Tilts the tab top down towards the front, so the label faces the front of the bi
 
 Full length | Single slot | With offset | Angled top
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-full.png" alt="Label tab as long as the bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-single-slot.png" alt="Label tab one base long"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-with-offset.png" alt="Label tab moved along the wall"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-angled.png" alt="Label tab with its top tilted to the front">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-label-tab-full.png" alt="Label tab as long as the bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-label-tab-single-slot.png" alt="Label tab one base long"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-label-tab-with-offset.png" alt="Label tab moved along the wall"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-label-tab-angled.png" alt="Label tab with its top tilted to the front">
 
 ### Hollow tab
 Default: off
 
 Shells the tab with the wall thickness. With a single compartment it is opened through the back wall of the bin, with more compartments it is left closed. On by default for shelled bins.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-hollow.png" alt="Bin cut through its middle, its label tab hollow and open through the back wall" width="400">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-label-tab-hollow.png" alt="Bin cut through its middle, its label tab hollow and open through the back wall" width="400">
 
 ### Open through side walls
 Default: off
@@ -286,24 +286,36 @@ Default: None
 
 An icon of a screw, nut or washer before the label text.
 
-Type | Icon | Name
-:--- | :---: | :---
-Screws | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-screw/32x32@2x.png" alt="Button head phillips screw" width="32"></picture> | Button head phillips screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-self-tapping-screw/32x32@2x.png" alt="Button head phillips self tapping screw" width="32"></picture> | Button head phillips self tapping screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-screw/32x32@2x.png" alt="Button head screw" width="32"></picture> | Button head screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-self-tapping-screw/32x32@2x.png" alt="Button head self tapping screw" width="32"></picture> | Button head self tapping screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-slotted-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-slotted-screw/32x32@2x.png" alt="Button head slotted screw" width="32"></picture> | Button head slotted screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-screw/32x32@2x.png" alt="Countersunk phillips screw" width="32"></picture> | Countersunk phillips screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-self-tapping-screw/32x32@2x.png" alt="Countersunk phillips self tapping screw" width="32"></picture> | Countersunk phillips self tapping screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-screw/32x32@2x.png" alt="Countersunk screw" width="32"></picture> | Countersunk screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-self-tapping-screw/32x32@2x.png" alt="Countersunk self tapping screw" width="32"></picture> | Countersunk self tapping screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-slotted-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-slotted-screw/32x32@2x.png" alt="Countersunk slotted screw" width="32"></picture> | Countersunk slotted screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/grub-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/grub-screw/32x32@2x.png" alt="Grub screw" width="32"></picture> | Grub screw
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/socket-head-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/socket-head-screw/32x32@2x.png" alt="Socket head screw" width="32"></picture> | Socket head screw
-Nuts | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-locknut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-locknut/32x32@2x.png" alt="Hex locknut" width="32"></picture> | Hex locknut
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-nut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-nut/32x32@2x.png" alt="Hex nut" width="32"></picture> | Hex nut
- | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/square-nut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/square-nut/32x32@2x.png" alt="Square nut" width="32"></picture> | Square nut
-Washers | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/washers/washer/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/washers/washer/32x32@2x.png" alt="Washer" width="32"></picture> | Washer
+**Screws**
+
+| Icon | Name |
+| :---: | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-screw/32x32@2x.png" alt="Button head phillips screw" width="32"></picture> | Button head phillips screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-self-tapping-screw/32x32@2x.png" alt="Button head phillips self tapping screw" width="32"></picture> | Button head phillips self tapping screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-screw/32x32@2x.png" alt="Button head screw" width="32"></picture> | Button head screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-self-tapping-screw/32x32@2x.png" alt="Button head self tapping screw" width="32"></picture> | Button head self tapping screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-slotted-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/button-head-slotted-screw/32x32@2x.png" alt="Button head slotted screw" width="32"></picture> | Button head slotted screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-screw/32x32@2x.png" alt="Countersunk phillips screw" width="32"></picture> | Countersunk phillips screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-self-tapping-screw/32x32@2x.png" alt="Countersunk phillips self tapping screw" width="32"></picture> | Countersunk phillips self tapping screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-screw/32x32@2x.png" alt="Countersunk screw" width="32"></picture> | Countersunk screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-self-tapping-screw/32x32@2x.png" alt="Countersunk self tapping screw" width="32"></picture> | Countersunk self tapping screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-slotted-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/countersunk-slotted-screw/32x32@2x.png" alt="Countersunk slotted screw" width="32"></picture> | Countersunk slotted screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/grub-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/grub-screw/32x32@2x.png" alt="Grub screw" width="32"></picture> | Grub screw |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/socket-head-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/screws/socket-head-screw/32x32@2x.png" alt="Socket head screw" width="32"></picture> | Socket head screw |
+
+**Nuts**
+
+| Icon | Name |
+| :---: | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/nuts/hex-locknut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/nuts/hex-locknut/32x32@2x.png" alt="Hex locknut" width="32"></picture> | Hex locknut |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/nuts/hex-nut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/nuts/hex-nut/32x32@2x.png" alt="Hex nut" width="32"></picture> | Hex nut |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/nuts/square-nut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/nuts/square-nut/32x32@2x.png" alt="Square nut" width="32"></picture> | Square nut |
+
+**Washers**
+
+| Icon | Name |
+| :---: | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/washers/washer/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/lib/gridfinityUtils/labelIcons/washers/washer/32x32@2x.png" alt="Washer" width="32"></picture> | Washer |
 
 ### Label style
 Default: Outline
@@ -317,13 +329,13 @@ Default: on
 
 Sets the label text in bold.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-options-light.gif" alt="Typing label text, picking an icon and each label style, with the bin at each change"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-label-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-label-options-light.gif" alt="Typing label text, picking an icon and each label style, with the bin at each change"></picture>
 
 # Base interface features
 
 The bottom of the bin, which makes it fit a Gridfinity baseplate.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-bottom-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-bottom-options-light.gif" alt="Going through the bottom options in the dialog, with the bin for each"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-bottom-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/gif/bin-bottom-options-light.gif" alt="Going through the bottom options in the dialog, with the bin for each"></picture>
 
 ## Generate base
 Default: on
@@ -367,7 +379,7 @@ The depth of the magnet sockets, for magnets of other sizes.
 
 Screw holes | Magnet sockets | Magnet sockets with tabs | Both, with grooves
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-screw-holes.png" alt="Bin bottom with screw holes"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-magnet-cutouts.png" alt="Bin bottom with magnet sockets"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-magnet-cutouts-with-tabs.png" alt="Bin bottom with tabbed magnet sockets"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-magnet-cutouts-and-screw-holes-with-groove.png" alt="Bin bottom with magnet sockets, screw holes and grooves">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-screw-holes.png" alt="Bin bottom with screw holes"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-magnet-cutouts.png" alt="Bin bottom with magnet sockets"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-magnet-cutouts-with-tabs.png" alt="Bin bottom with tabbed magnet sockets"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/2588dd7949be8252da9554492ebc2c2da0601d1a/documentation/assets/models/bin-magnet-cutouts-and-screw-holes-with-groove.png" alt="Bin bottom with magnet sockets, screw holes and grooves">
 
 # Changes
 
