@@ -1,208 +1,399 @@
-# Basic size
+The bin dialog, under Create > Gridfinity bin in the Solid workspace, groups its options in sections, described here in the order the dialog shows them. Defaults are the dialog's original ones, **Save as defaults** in the Changes section replaces them with your own.
 
-Changing these parameters might affect compatibility with models created by Gridfinity community, so it ins't recommended. However it might be useful if you want to get something what meets your specific needs, for example if you want to create bins which are half standard grid wide to fill the gap in your drawer.
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/fusion-dialog-bin-generator.png" alt="The bin dialog with its original defaults" width="500">
+
+# Info
+
+A link to this page and the add-in's version.
+
+# Basic sizes
+
+Changing these might affect compatibility with models created by the Gridfinity community, so it isn't recommended.
 
 ## Base width unit (mm)
-Default: 42mm
+Default: 42.00 mm
 
-This is the size of a base width unit. It defines the width of a single base section and measured along X axis.
-
+The size of a single base section along the X axis.
 
 ## Base length unit (mm)
-Default: 42mm
+Default: 42.00 mm
 
-This is the size of a base length unit. It defines the length of a single base section and measured along Y axis.
+The size of a single base section along the Y axis.
 
 ## Bin height unit (mm)
-Default: 7mm
+Default: 7.00 mm
 
 The size of a single vertical section.
 
-## Bin xy tolerance (mm)
-Default: 0.25mm
+## Bin xy clearance (mm)
+Default: 0.25 mm
 
-Horizontal clearance applied between neighbouring bins and bin base to baseplate interface. Smaller value would ensure tighter fit, larger value will allow for more lose fit.
+Horizontal clearance between neighbouring bins and between the bin base and the baseplate. A smaller value gives a tighter fit, a larger value a looser one.
+
+The baseplate sockets follow the grid exactly, the bin stands the clearance in from the grid line on every side, its feet as well as its walls. So two bins side by side have twice the clearance between them, and each foot has the clearance all around it in its socket.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/diagrams/bin-xy-clearance-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/diagrams/bin-xy-clearance-light.svg" alt="Cross section where two bins meet over a baseplate ridge: each bin stands the clearance in from the grid line, twice the clearance between the bins, and the clearance between each foot and its socket" width="600"></picture>
 
 # Main dimensions
 
-This section allows you to specify main dimensions of bin body. It also shows you total width, length and height calculated in mm.
+The size of the bin in base units, and its actual size in mm.
 
-## Bin width (u)
+## Bin width, X (u)
+Default: 2.00
 
-Total bin width specified in width units. This number would define amount of base sections along X axis.
-
-```
-(bin width, mm) = (base width unit, mm) * (bin width) - 2*(xy tolerance, mm)
-```
-
-## Bin length (u)
-
-Total bin length specified in length units. This number would define amount of base sections along Y axis.
+The bin width in whole or half base units, the number of base sections along the X axis.
 
 ```
-(bin length, mm) = (base length unit, mm) * (bin length) - 2*(xy tolerance, mm)
+(bin width, mm) = (base width unit, mm) * (bin width) - 2 * (bin xy clearance, mm)
 ```
 
-## Bin height (u)
+## Bin length, Y (u)
+Default: 3.00
 
-Total bin height specified in height units. The following formula can be used to calculate total bin height from the base to the top edge
+The bin length in whole or half base units, the number of base sections along the Y axis.
 
 ```
-(bin height, mm) = (bin height unit, mm) * (bin height) + (stackable lip height if enabled, mm)
+(bin length, mm) = (base length unit, mm) * (bin length) - 2 * (bin xy clearance, mm)
 ```
 
-## Calculated bin dimensions
+## Half grid
+Default: off
 
-3 bin dimensions calculated dynamically for convenience.
+Puts the bin on half size feet, for a half grid baseplate, the bin keeps its size in base units. Without it a size ending in a half gets whole feet and a row of half feet along the back or right side, halved across the row only. Half feet have no magnet or screw holes, there is no room for them.
+
+Whole feet | Half grid | Size ending in a half
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-half-grid-off.png" alt="Bin on whole feet"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-half-grid-on.png" alt="Bin on half size feet"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-half-grid-half-row.png" alt="Bin with a row of half feet">
+
+## Bin height, Z (u)
+Default: 5.00
+
+The bin height in height units, from the bottom of the base to the top of the bin wall, the lip comes on top.
+
+```
+(bin height, mm) = (bin height unit, mm) * (bin height) + (lip height, mm)
+```
+
+The lip adds 3.8mm with **Trim lip top**, and nothing without a lip. Untrimmed its height depends on the clearance, 4.75 - sqrt(2) / 4 ≈ 4.396mm at the default 0.25mm:
+
+```
+(lip height, mm) = 5 - (1 + sqrt(2)) * (bin xy clearance, mm)
+```
+
+The height goes into a user parameter of the design, `gfBin1_heightU`, the number being the first one available in the design, so the next bin gets `gfBin2_heightU`. Changing it in Modify > Change Parameters makes the bin taller or lower without generating it again. The parameter is made only when the bin has a body, see **Generate body**.
+
+## Custom shape
+Default: off
+
+Shows a drawing of the bin cells, click or drag across cells to leave them out of the bin or put them back, so the bin fills an L or another tetris like spot. **Fill all** puts every cell back, unticking the option does the same.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-custom-shape-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-custom-shape-light.gif" alt="Drawing a bin shape, with the bin on every cell, then cells left out"></picture>
+
+## Actual dimensions (mm)
+
+The width, length and height of the bin in mm, as calculated above.
 
 # Bin features
 
-## Generate body
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-features-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-features-light.gif" alt="Changing the size, type and wall thickness of a bin, with the bin at each change"></picture>
 
-When checked bin body will be generated. Uncheck if you want to generate base sections only, might be useful for generating base to attach it to already existing model.
+## Generate body
+Default: on
+
+When unchecked only the base is generated. Sometimes might be useful to generate base and feet separately for especially complex configurations.
 
 ## Bin type
+Default: Hollow
+
+Hollow | Shelled | Solid
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/hollow-bin.png" alt="Hollow bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/shelled-bin.png" alt="Shelled bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/solid-bin.png" alt="Solid bin">
 
 ### Hollow
 
-Default bin type, results in generating an empty bin.
+An empty bin with a solid bottom above the base.
 
 ### Shelled
 
-Similar to previous option, but it uses Shell operation to leave even wall thickness on the sides and bottom. Currently isn't compatible with other bin features like label tab, scoop or compartments.
+Like hollow, but shelled to an even wall thickness on the sides and the bottom, to save printing time and filament.
 
 ### Solid
 
-Generate a filled bin without compartments. This option is intended to create a solid bin body for further editing. For example you can subtract another body from it to create storage for a specific item.
-![](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/d58c34aac36d636c813d5c0733e511dc8d12808f/documentation/assets/gif/specialized-bin-nozzle-creation.gif)
+A filled bin, intended as a start for further editing, for example subtracting another body from it to make a holder for a specific item.
+
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/specialized-bin-nozzle-creation.gif" alt="Creating a holder for nozzles from a solid bin">
 
 ## Bin wall thickness
+Default: 1.20 mm
 
-Thickness of bin side walls, measured in mm.
+Thickness of the bin walls, and of the bottom of a shelled bin.
 
 ## Generate lip for stackability
+Default: on
 
-Adds a lip at the top of the bin, it is about 3.8mm tall. It is useful for stacking bins one on top of another.
+Adds a lip to the top of the bin, so bins can be stacked on top of each other. Without it the wall remains straight and the bin is slightly shorter.
 
 ## Generate lip notches
+Default: off
 
 Adds little notches along the edge of the lip preventing stacked bins from sliding. Note that the notches are relatively small and are less effective on larger bins.
 
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-notches.png" alt="Bin with lip notches, highlighted, where the feet of a bin stacked on top meet" width="400">
+
+## Lip type
+Default: Light
+
+**Light** keeps the same contact geometry as the original profile but reduces the lip thickness.  
+**Full** follows the original Gridfinity profile, narrowing to an inner tip with a support under it, and a scoop wall as thick as the tip.
+
+## Trim lip top
+Default: on
+
+Cuts the top of the lip flat at 3.8mm, about 0.6mm lower, instead of the sharp edge of the original profile. It doesn't change the stacking height, but helps printing consistency, as depending on slicer settings a sharp top could come out 1-2 layers different between bins.
+
+Light | Full | Full, not trimmed
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-light.png" alt="Light lip, cut through"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-full.png" alt="Full lip, cut through"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-lip-full-untrimmed.png" alt="Full lip with a sharp top, cut through">
+
+## Fold long walls for stiffness
+Default: on
+
+Folds the walls of hollow and shelled bins in along shallow creases, origami style, so tall long walls bow less. A bin gets them when it's at least **Creased bin min height** tall and its longest wall is at least **Creased wall min length** long, in base units along the whole wall, corners included, see their defaults below. Walls are split into even panels up to the max panel length, walls shorter than a panel of the longest one stay flat. The scoop wall stays flat and doesn't count towards the length, the scoop braces it. A creased bin has a single compartment and a solid label tab.
+
+Off | On | Shorter panels
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-creases-off.png" alt="Bin with flat walls"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-creases-on.png" alt="Bin with creased walls"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-creases-panels.png" alt="Bin with walls creased in shorter panels">
+
+### Crease depth
+Default: 2.00 mm
+
+How far the creases fold the wall in.
+
+### Creased wall min length (u)
+Default: 2.85
+
+The shortest wall that gets creases, in base units.
+
+### Crease panel max length (u)
+Default: 4.75
+
+The longest panel between creases, in base units, a wall is split into as many even panels as it takes.
+
+### Creased bin min height (u)
+Default: 10.00
+
+The lowest bin that gets creases, in height units.
+
 # Bin compartments
 
-This section allows you to configure unique compartments layout for your bin. It uses a dynamic grid system as a base to define various compartment configurations.
+Splits the bin into compartments, a uniform grid, or merged cells for compartments of different sizes.
 
-## Grid width
+## Grid width and length
+Default: 1 by 1
 
-Amount of compartment grid cells along X axis. The width of each cell will be calculated based on the width of the bin and amount of cells.
+The number of compartment grid cells along the X and the Y axis. Each cell is as wide as the bin width divided by the number of cells, and the same for the length.
 
-## Grid length
+## Edit compartment layout
+Default: off
 
-Amount of compartment grid cells along Y axis. The length of each cell will be calculated based on the length of the bin and amount of cells.
+Shows a drawing of the compartment grid. Drag across cells to merge them into a larger compartment, compartments it cuts through fall back to single cells. Click a compartment to select it and give it its own:
+- **Label**, the text of its label tab, empty takes the text from the Label tab section
+- **Icon** on its label
+- **Depth**, from the top of the bin in mm, empty for the full depth
 
-## Grid type
+**Split** turns it back into single cells. Unticking the option resets the compartments to the uniform grid.
 
-Allows selection between custom and uniform. Uniform option will turn each grid cell into equally sized rectangular compartment.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-compartments-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-compartments-light.gif" alt="Merging compartments and naming one, with the bin as compartments are merged and labeled"></picture>
 
-Custom option will show a table which allows to fully customize each compartment size, location and depth individually. It provides "Reset to uniform" button which will populate the table with parameters required to get uniform grid, this option might be useful to speed up initial setup and start immediately customizing the grid. Each row in the table defines a single compartment using 5 parameters:
-- **X position**, **Y position** X and Y indices of the compartment first cell. For example if compartments grid size was defined as 4 by 6 then to put a compartment into the bottom left corner you need to specify location `(0, 0)`, for the bottom right `(3, 0)`, for the top right `(3, 5)`. Note that location indices start with 0.
+Uniform compartments | Custom compartments A | Custom compartments B
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/bin-uniform-compartments-options.png" alt="Uniform compartments options"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/bin-custom-compartments-variant-a-options.png" alt="Custom compartments A options"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/ui/bin-custom-compartments-variant-b-options.png" alt="Custom compartments B options">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-uniform-compartments.png" alt="Bin with uniform compartments"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-custom-compartments-variant-a.png" alt="Bin with custom compartments A"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-custom-compartments-variant-b.png" alt="Bin with custom compartments B">
 
-Below is the picture showing how compartment grid coordinates work
-![](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/d58c34aac36d636c813d5c0733e511dc8d12808f/documentation/assets/compartments%20grid/compartments-coordinates.png)
+## Scoop
 
-Custom compartments can overlap to create complex shapes
+### Add scoop (along bin width)
+Default: off
 
-![](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/d58c34aac36d636c813d5c0733e511dc8d12808f/documentation/assets/compartments%20grid/compartments-custom-shape.png)
+Rounds the bottom edge at the front of the bin, along the X axis, so small parts can be scooped out. Each compartment gets its own scoop.
 
-## Add scoop (along bin width)
+### Scoop max radius (mm)
+Default: 25.00 mm
 
-When checked it will generate a large fillet along the bin bottom edge parallel to X axis. A scoop is generated for each compartment individually.
+The largest radius of the scoop, it is smaller in bins too low for it.
+
+No scoop | Scoop
+:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-scoop-off.png" alt="Bin without a scoop"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-scoop-on.png" alt="Bin with a scoop">
 
 ## Label tab
 
-This section allows to configure a label tab parameters.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-tab-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-tab-options-light.gif" alt="Changing the label tab length and position in the dialog, with the bin for each"></picture>
 
 ### Add label tab (along bin width)
+Default: off
 
-When checked it will generate a label tab along a top bin edge parallel to X axis. An individual tab will be generated for each compartment.
+Adds a label tab along the top of the back wall, along the X axis. Each compartment gets its own tab, along its back wall.
 
 ### Tab length (u)
+Default: 1.00
 
-Tab length measured along X axis, specified in base width units.
+The tab length along the X axis, in base units.
 
 ### Tab width (mm)
+Default: 13.00 mm
 
-Tab width measured along Y axis, specified in mm.
+How far the tab reaches into the bin, along the Y axis.
 
 ### Tab offset (u)
+Default: 0.00
 
-Tab offset from the bin wall, specified in base width units.
+The tab's distance from the left side of the compartment, in base units.
 
 ### Tab overhang angle
+Default: 45.0 deg
 
-Tab overhang angle, specified in degrees. Can be adjusted to for easier printability or to save a little space under the tab.
+The angle of the underside of the tab, it can be adjusted for easier printing or to save a little space under the tab.
 
-# Bin interface features
+### Tab top angle
+Default: 0.0 deg
 
-This section is focused on features applied to the bin bottom interface which makes any bin gridfinity compatible.
+Tilts the tab top down towards the front, so the label faces the front of the bin.
+
+Full length | Single slot | With offset | Angled top
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-full.png" alt="Label tab as long as the bin"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-single-slot.png" alt="Label tab one base long"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-with-offset.png" alt="Label tab moved along the wall"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-angled.png" alt="Label tab with its top tilted to the front">
+
+### Hollow tab
+Default: off
+
+Shells the tab with the wall thickness. With a single compartment it is opened through the back wall of the bin, with more compartments it is left closed. On by default for shelled bins.
+
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-label-tab-hollow.png" alt="Bin cut through its middle, its label tab hollow and open through the back wall" width="400">
+
+### Open through side walls
+Default: off
+
+Also opens a hollow tab through the side walls of the bin where it runs into them, not only through the back wall. Only for a single compartment.
+
+### Label text
+Default: empty
+
+Text on every compartment label, compartments in the layout drawing can have their own. Each label gets a text parameter, `gfBin1_label`, or `gfBin1_label1`, `gfBin1_label2` and so on with more compartments, numbered like the height parameter, so it can be changed later in Modify > Change Parameters without generating the bin again.
+
+### Label icon
+Default: None
+
+An icon of a screw, nut or washer before the label text.
+
+Type | Icon | Name
+:--- | :---: | :---
+Screws | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-screw/32x32@2x.png" alt="Button head phillips screw" width="32"></picture> | Button head phillips screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-phillips-self-tapping-screw/32x32@2x.png" alt="Button head phillips self tapping screw" width="32"></picture> | Button head phillips self tapping screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-screw/32x32@2x.png" alt="Button head screw" width="32"></picture> | Button head screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-self-tapping-screw/32x32@2x.png" alt="Button head self tapping screw" width="32"></picture> | Button head self tapping screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-slotted-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/button-head-slotted-screw/32x32@2x.png" alt="Button head slotted screw" width="32"></picture> | Button head slotted screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-screw/32x32@2x.png" alt="Countersunk phillips screw" width="32"></picture> | Countersunk phillips screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-phillips-self-tapping-screw/32x32@2x.png" alt="Countersunk phillips self tapping screw" width="32"></picture> | Countersunk phillips self tapping screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-screw/32x32@2x.png" alt="Countersunk screw" width="32"></picture> | Countersunk screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-self-tapping-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-self-tapping-screw/32x32@2x.png" alt="Countersunk self tapping screw" width="32"></picture> | Countersunk self tapping screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-slotted-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/countersunk-slotted-screw/32x32@2x.png" alt="Countersunk slotted screw" width="32"></picture> | Countersunk slotted screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/grub-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/grub-screw/32x32@2x.png" alt="Grub screw" width="32"></picture> | Grub screw
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/socket-head-screw/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/screws/socket-head-screw/32x32@2x.png" alt="Socket head screw" width="32"></picture> | Socket head screw
+Nuts | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-locknut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-locknut/32x32@2x.png" alt="Hex locknut" width="32"></picture> | Hex locknut
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-nut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/hex-nut/32x32@2x.png" alt="Hex nut" width="32"></picture> | Hex nut
+ | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/square-nut/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/nuts/square-nut/32x32@2x.png" alt="Square nut" width="32"></picture> | Square nut
+Washers | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/washers/washer/32x32@2x-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/lib/gridfinityUtils/labelIcons/washers/washer/32x32@2x.png" alt="Washer" width="32"></picture> | Washer
+
+### Label style
+Default: Outline
+
+- **Outline** splits the tab face along the label, so a slicer can print it in a color of its own. The label shows in its own color in Fusion, and **Gridfinity export** from the right-click menu paints it for the slicer
+- **Engraved** cuts the label into the tab
+- **Embossed** raises the label from a lowered tab
+
+### Bold label text
+Default: on
+
+Sets the label text in bold.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-label-options-light.gif" alt="Typing label text, picking an icon and each label style, with the bin at each change"></picture>
+
+# Base interface features
+
+The bottom of the bin, which makes it fit a Gridfinity baseplate.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-bottom-options-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/gif/bin-bottom-options-light.gif" alt="Going through the bottom options in the dialog, with the bin for each"></picture>
 
 ## Generate base
+Default: on
 
-When checked bin will be generated with bottom base sections. Uncheck if you need to create a bin body without base, can be useful for vase mode printing or creating some generic boxes.
+When unchecked the bin is generated without the base, which can be useful for vase mode printing or generic boxes.
+
+## Add joint origins
+Default: off
+
+A joint origin at the bottom center of every foot, to joint the bin into baseplate sockets.
 
 ## Add screw holes
+Default: off
 
-When checked will generate 4 screw holes in each base section allowing to secure bins with screw. Holes are generated in square pattern `26mm` apart.
+Adds a screw hole in each corner of every base section, 26mm apart, to screw the bin down.
 
 ## Screw hole diameter
+Default: 3.00 mm
 
-Diameter of screw holes. Can be used to make bin compatible with different screw sizes.
+The diameter of the screw holes, for screws of other sizes.
 
 ## Add magnet sockets
+Default: off
 
-When checked will generate sockets for magnets which can be glued in after printing. If selected in combination with "Add screw holes" it will also generate special grooves to allow printing using bridging without supports as shown on the picture below.
-
-|Bottom view|Highlighted different layers|Sliced view|
-|---|---|---|
-|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/6188a58e-e802-4c7c-ad05-55cf9db2d34c)|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/f9fba22b-8a20-443d-9358-efde36b4b92b)|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/601bcd69-c511-412d-abb1-d7e955a22ab9)|
-
+Adds sockets for magnets to glue or press in after printing. Together with screw holes the sockets get grooves, so they print bridged without supports.
 
 ## Add tabs to magnet sockets
+Default: off
 
-When checked will generate extra cutouts around magnet sockets allowing easier extraction of the magnets if needed. This is especially useful when installing magnets with press fit, however, might make extraction of glued magnets easier as well
-
-|With screws|No screws|
-|---|---|
-|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/5c1f3b5b-ebca-44e2-a2c3-dc189f6f78a1)|![image](https://github.com/Le0Michine/FusionGridfinityGenerator/assets/2707008/e19c9c1f-1300-4ba9-a29a-e16acccfba80)|
+Adds small cutouts around the magnet sockets, which make the magnets easier to take out. Especially useful for press fit magnets, but also for glued ones.
 
 ## Magnet cutout diameter
+Default: 6.50 mm
 
-The diameter of sockets created for magnets. Can be used to allow for non standard magnet size or to achieve snug fit and eliminate need for glue.
+The diameter of the magnet sockets, for magnets of other sizes or a snug fit without glue.
 
 ## Magnet cutout depth
+Default: 2.40 mm
 
-The depth of sockets created for magnets. Can be used to allow for non standard magnet size.
+The depth of the magnet sockets, for magnets of other sizes.
+
+Screw holes | Magnet sockets | Magnet sockets with tabs | Both, with grooves
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-screw-holes.png" alt="Bin bottom with screw holes"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-magnet-cutouts.png" alt="Bin bottom with magnet sockets"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-magnet-cutouts-with-tabs.png" alt="Bin bottom with tabbed magnet sockets"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/a8233fb2d687353c7167b8811366bbc39775b8c1/documentation/assets/models/bin-magnet-cutouts-and-screw-holes-with-groove.png" alt="Bin bottom with magnet sockets, screw holes and grooves">
 
 # Changes
 
-This section allows you to preserve your inputs after bin is created. It is handy when you need to generate multiple bins with small adjustments between each iteration.
+Keeps the dialog's inputs between bins and Fusion sessions.
 
-## Reset inputs after creation
+- **Save as defaults** saves the current inputs as the dialog's new defaults, the dialog opens with them
+- **Reset to defaults** sets the inputs back to the saved defaults
+- **Clear defaults** wipes the saved defaults and sets the inputs back to the original ones
+- **Save to file** saves the settings to a JSON file, **Load from file** sets the inputs from one
+- **Copy** copies the settings to the clipboard as JSON
 
-Will reset your inputs once a bin is created to the default values
-
-## Preserve inputs
-
-Will preserve user input. The input will be lost if Fusion 360 is closed.
+A generated bin keeps its settings, its right-click menu shows them in **Gridfinity settings**, **Gridfinity rebuild** builds it again in place with changed settings and **Gridfinity clone** opens this dialog with them.
 
 # Preview
 
-This section allows to preview the result which will be generated once you click "OK". It is useful when you want to make some extra adjustments before confirming.
+Shows the bin before **OK** is clicked, to make adjustments first.
 
-## Show auto update preview
+## Show auto update preview (slow)
+Default: off
 
-Keeps updating preview on each input change. Can be slow for larger bins or large amount of compartments. It is recommended to use "Update preview once" button below to generate preview for more complex or larger bins.
+Updates the preview on every change of the inputs. It can be slow for large bins or many compartments, **Update preview once** is better for those.
 
 ## Update preview once
 
-Triggers single render for preview. Any change to the inputs will hide it until clicked again. It allows you to generate preview on demand without need to wait for it generate after each input change.
+Shows the preview once, any change of the inputs hides it until clicked again.
+
+## Last preview
+
+How long the last preview took.
