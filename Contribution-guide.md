@@ -66,14 +66,14 @@ Running from a git checkout also adds the development commands to **Utilities > 
 python3 -m pytest
 ```
 
-**Shape snapshot tests** build bins and baseplates in Fusion and compare them with recorded snapshots. Each case is a JSON file in `tests/e2e/cases` with the settings that differ from the defaults. Run them with **Gridfinity tests: run**, and record new snapshots with **Gridfinity tests: update snapshots** when a change to the shapes is intended. See the [snapshot tests README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/7a551eb4cc346a98fb23be51288324bc05c78f20/tests/e2e/README.md).
+**Shape snapshot tests** build bins and baseplates in Fusion and compare them with recorded snapshots. Each case is a JSON file in `tests/e2e/cases` with the settings that differ from the defaults. Run them with **Gridfinity tests: run**, and record new snapshots with **Gridfinity tests: update snapshots** when a change to the shapes is intended. See the [snapshot tests README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/1d7c65dacef87712deeaf761b29c276de02069be/tests/e2e/README.md).
 
 When fixing a bug where a bin or baseplate fails to build, add a case with the settings that failed, so it stays fixed.
 
 # Documentation
 
 - **The wiki** is written in `documentation/wiki` and published by a GitHub workflow on each push to master, don't edit the wiki on GitHub. `<!-- default:<input id> -->` fills in an input's default from the dialog, so the pages follow changes to the defaults. Run `python3 tools/wiki/wikiPages.py check` to list the inputs a page doesn't mention yet.
-- **Dialog screenshots** are taken without Fusion by `tools/screenshots`, from the commands' own code. See the [screenshots README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/7a551eb4cc346a98fb23be51288324bc05c78f20/tools/screenshots/README.md).
+- **Dialog screenshots** are taken without Fusion by `tools/screenshots`, from the commands' own code. See the [screenshots README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/1d7c65dacef87712deeaf761b29c276de02069be/tools/screenshots/README.md).
 - **Model pictures** are rendered in Fusion from presets in `tools/screenshots/models`, with **Gridfinity docs: render models**.
 
 When a change adds or changes a dialog input, update its section on the wiki page and the screenshots that show it.
