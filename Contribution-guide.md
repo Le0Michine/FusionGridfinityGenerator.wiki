@@ -72,7 +72,7 @@ Running from a git checkout also adds the development commands to **Utilities > 
 python3 -m pytest
 ```
 
-**Shape snapshot tests** build bins and baseplates in Fusion and compare them with recorded snapshots. Each case is a JSON file in `tests/e2e/cases` with the settings that differ from the defaults. Run them with **Gridfinity tests: run**, and record new snapshots with **Gridfinity tests: update snapshots** when a change to the shapes is intended. See the [snapshot tests README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/tests/e2e/README.md).
+**Shape snapshot tests** build bins and baseplates in Fusion and compare them with recorded snapshots. Each case is a JSON file in `tests/e2e/cases` with the settings that differ from the defaults. Run them with **Gridfinity tests: run**, and record new snapshots with **Gridfinity tests: update snapshots** when a change to the shapes is intended. See the [snapshot tests README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/c988385535074cc65b2550cfd169b77b4086032a/tests/e2e/README.md).
 
 A run builds each case in a document in inches as well, a case fails unless both builds come to the same shape with the faces split the same way, and the report shows the mm and inch builds side by side. A run also fails a case with a sketch that isn't fully constrained.
 
@@ -81,10 +81,28 @@ When fixing a bug where a bin or baseplate fails to build, add a case with the s
 # Documentation
 
 - **The wiki** is written in `documentation/wiki` and published by a GitHub workflow on each push to master, don't edit the wiki on GitHub. `<!-- default:<input id> -->` fills in an input's default from the dialog, so the pages follow changes to the defaults. Run `python3 tools/wiki/wikiPages.py check` to list the inputs a page doesn't mention yet.
-- **Dialog screenshots** are taken without Fusion by `tools/screenshots`, from the commands' own code. See the [screenshots README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/tools/screenshots/README.md).
+- **Dialog screenshots** are taken without Fusion by `tools/screenshots`, from the commands' own code. See the [screenshots README](https://github.com/Le0Michine/FusionGridfinityGenerator/blob/c988385535074cc65b2550cfd169b77b4086032a/tools/screenshots/README.md).
 - **Model pictures** are rendered in Fusion from presets in `tools/screenshots/models`, with **Gridfinity docs: render models**.
 
 When a change adds or changes a dialog input, update its section on the wiki page and the screenshots that show it.
+
+# Translations
+
+The dialogs follow Fusion's language, German is translated, any other language shows English. The English text in the code is the key of its translation:
+
+- **Dialogs and messages** go through `i18n.t` (`lib/i18n.py`), with `{name}` placeholders for values: `i18n.t('Version {version}', version=version)`. A new label, tooltip or message needs an entry in the `DE` dictionary there, a text without one stays English.
+- **Dropdown items** are shown with `i18n.item` and read back with `i18n.key`, so the state, the config files and the settings kept in a body's tag stay English. `CommandUiState` does that for inputs it keeps.
+- **Sketches and construction planes** are named with `i18n.sketchName` and `i18n.planeName`, from the pieces in `PARTS_DE`. Bodies, timeline features and parameters keep their English names, the add-in finds them again by them.
+- **Pages** in dialogs have their own dictionary in `lib/ui/html/i18n.js`, include it before a page's own script. `browserPages.pageUrl` tells a page its language.
+
+`LANGUAGE` in `lib/i18n.py` can be set to `de` or `en` to try a language whatever Fusion is set to. The unit tests check that every translation keeps the placeholders of its English text.
+
+To add a language, say French with the code `fr`:
+
+1. In `lib/i18n.py`, add a dictionary like `DE` with the texts and one like `PARTS_DE` with the pieces of the sketch and plane names, and register them under `'fr'` in `TRANSLATIONS` and `PARTS`, with the words for sketch and plane.
+2. Map Fusion's language to the code in `FUSION_LANGUAGES`, by its name in `adsk.core.UserLanguages`: `'FrenchLanguage': 'fr'`.
+3. In `lib/ui/html/i18n.js`, add the page texts and the patterns for texts with values under `fr` in `TRANSLATIONS`.
+4. Keep labels short, the dialogs have a narrow column for them. Texts left out stay English, so a language can start with the dialogs and fill in the rest later.
 
 # Pull requests
 

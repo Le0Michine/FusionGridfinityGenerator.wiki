@@ -1,6 +1,6 @@
 The baseplate dialog, under Create > Gridfinity baseplate in the Solid workspace, groups its options in sections, described here in the order the dialog shows them. Defaults are the dialog's original ones, **Save as defaults** in the Inputs section replaces them with your own.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/fusion-dialog-baseplate-generator.png" alt="The baseplate dialog filling an area for a Prusa XL bed" width="500">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/fusion-dialog-baseplate-generator.png" alt="The baseplate dialog filling an area for a Prusa XL bed" width="500">
 
 # Info
 
@@ -27,14 +27,14 @@ Default: 0.25 mm
 
 The gap on each side between a bin and its cell. Each socket is made the clearance larger than its cell, while a bin's feet are the clearance smaller, so a foot has twice the clearance to its socket. Keep it the same as the **Bin xy clearance** of the bins. From 0.1mm to 0.5mm.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/diagrams/bin-xy-clearance-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/diagrams/bin-xy-clearance-light.svg" alt="Cross section where two bins meet over a baseplate ridge: each bin stands the clearance in from the grid line and each socket reaches the clearance past it, twice the clearance between the bins and between each foot and its socket" width="600"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/diagrams/bin-xy-clearance-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/diagrams/bin-xy-clearance-light.svg" alt="Cross section where two bins meet over a baseplate ridge: each bin stands the clearance in from the grid line and each socket reaches the clearance past it, twice the clearance between the bins and between each foot and its socket" width="600"></picture>
 
 ## Plate edge clearance (mm)
 Default: 0.05 mm
 
 How far the edge of a plate stops short of the grid line where it meets another plate, the pieces of a filled area or plates generated in grid units laid side by side. Two plates together leave twice it between them, while their sockets stay on the grid. From 0.025mm to 0.25mm.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/diagrams/baseplate-seam-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/diagrams/baseplate-seam-light.svg" alt="Cross section where two plates meet: each stops the plate edge clearance short of the grid line, twice it between the plates, and the ridges cut flat by the top trim" width="600"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/diagrams/baseplate-seam-dark.svg"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/diagrams/baseplate-seam-light.svg" alt="Cross section where two plates meet: each stops the plate edge clearance short of the grid line, twice it between the plates, and the ridges cut flat by the top trim" width="600"></picture>
 
 # Main dimensions
 
@@ -44,7 +44,7 @@ Default: Fill area
 - **Fill area** fits the grid into an area, such as a drawer, and splits it into pieces fitting your print bed
 - **Grid units** makes a single plate of a number of cells, with optional padding on its sides, see **Side padding**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/gif/baseplate-fill-area-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/gif/baseplate-fill-area-light.gif" alt="Switching to fill area, entering the area length and switching between Prusa printers, with the baseplate pieces for each"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/gif/baseplate-fill-area-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/gif/baseplate-fill-area-light.gif" alt="Switching to fill area, entering the area length and switching between Prusa printers, with the baseplate pieces for each"></picture>
 
 ## Fill area
 
@@ -65,9 +65,9 @@ Where the space left past the whole cells fits a row of half size cells, adds on
 
 | | The dialog's Result drawing |
 | :--- | :---: |
-| Centered, the default | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/baseplate-fill-centered-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/baseplate-fill-centered-light.png" alt="Grid centered in the area, with a row of half cells on the right" width="500"></picture> |
-| Pushed to the left and front | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/baseplate-fill-left-front-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/baseplate-fill-left-front-light.png" alt="Grid pushed to the left and front of the area, the padding on the right and back" width="500"></picture> |
-| Without half cells | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/baseplate-fill-no-half-cells-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/ui/baseplate-fill-no-half-cells-light.png" alt="Grid centered in the area, padding in place of the half cells" width="500"></picture> |
+| Centered, the default | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/baseplate-fill-centered-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/baseplate-fill-centered-light.png" alt="Grid centered in the area, with a row of half cells on the right" width="500"></picture> |
+| Pushed to the left and front | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/baseplate-fill-left-front-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/baseplate-fill-left-front-light.png" alt="Grid pushed to the left and front of the area, the padding on the right and back" width="500"></picture> |
+| Without half cells | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/baseplate-fill-no-half-cells-dark.png"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/ui/baseplate-fill-no-half-cells-light.png" alt="Grid centered in the area, padding in place of the half cells" width="500"></picture> |
 
 ### Print bed
 
@@ -104,7 +104,7 @@ The number of cells along X and along Y. The plate's edges stop the **Plate edge
 ## Baseplate type
 Default: Light
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/gif/baseplate-types-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/gif/baseplate-types-light.gif" alt="Picking each baseplate type, with light, skeletonized and full baseplates"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/gif/baseplate-types-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/gif/baseplate-types-light.gif" alt="Picking each baseplate type, with light, skeletonized and full baseplates"></picture>
 
 ### Light
 
@@ -120,7 +120,7 @@ A thick plate with a solid bottom, the heaviest option. It takes the longest to 
 
 Light | Skeletonized | Full
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/models/baseplate-light.png" alt="Light baseplate"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/models/baseplate-skeletonized-bottom.png" alt="Skeletonized baseplate from below, with magnet sockets and screw holes"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/models/baseplate-full-bottom.png" alt="Full baseplate from below, with magnet sockets and screw holes">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/models/baseplate-light.png" alt="Light baseplate"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/models/baseplate-skeletonized-bottom.png" alt="Skeletonized baseplate from below, with magnet sockets and screw holes"> | <img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/models/baseplate-full-bottom.png" alt="Full baseplate from below, with magnet sockets and screw holes">
 
 ## Add joint origins
 Default: off
@@ -173,7 +173,7 @@ Default: 0.00 mm
 
 How wide the padding is on each side: left is -X, right +X, top +Y and bottom -Y, 0 leaves the side without one. Each side with padding gets a user parameter, such as `gfPlate1_paddingLeft`, to change it in place later.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/models/baseplate-padding.png" alt="Baseplate with padding on its left and bottom sides" width="400">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/models/baseplate-padding.png" alt="Baseplate with padding on its left and bottom sides" width="400">
 
 ## Advanced plate size options
 
@@ -182,7 +182,7 @@ Default: 6.40 mm
 
 The solid layer under the sockets of Skeletonized and Full plates, where the magnet sockets and screw holes go. Thicker plates are stiffer and heavier. Not to be confused with **Padding bottom** of **Side padding**, the strip along the plate's -Y side.
 
-<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/models/baseplate-full-section.png" alt="Full baseplate cut through, the socket profile on top of the bottom padding" width="400">
+<img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/models/baseplate-full-section.png" alt="Full baseplate cut through, the socket profile on top of the bottom padding" width="400">
 
 ### Top trim (mm)
 Default: 0.50 mm
@@ -194,7 +194,7 @@ Default: off
 
 Holes through the sides of Skeletonized plates, to join plates with screws or with pieces of filament glued in. They go through every outer side and through the seams between the pieces of a filled area. Sides with padding or half cells get none, no other plate joins them there. Light and Full plates have none, the option is turned off for them.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/gif/baseplate-connection-holes-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c1e2d7a915a2addd5ead62ac37ef078be39b1d20/documentation/assets/gif/baseplate-connection-holes-light.gif" alt="Turning on connection holes and changing their diameter, with a skeletonized baseplate without, with 3.2 mm and with 5 mm connection holes"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/gif/baseplate-connection-holes-dark.gif"><img src="https://raw.githubusercontent.com/Le0Michine/FusionGridfinityGenerator/c988385535074cc65b2550cfd169b77b4086032a/documentation/assets/gif/baseplate-connection-holes-light.gif" alt="Turning on connection holes and changing their diameter, with a skeletonized baseplate without, with 3.2 mm and with 5 mm connection holes"></picture>
 
 ### Connection hole diameter
 Default: 3.20 mm
